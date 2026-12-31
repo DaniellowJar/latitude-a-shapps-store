@@ -1,0 +1,34 @@
+{
+  "name": "Latitude A-Shapps Repository",
+  "identifier": "io.github.daniellowjar.a-shapps",
+  "apps": [
+    {
+      "name": "YT From A-shell",
+      "bundleIdentifier": "io.github.daniellowjar.yt",
+      "developerName": "DaniellowJar",
+      "subtitle": "YouTube client inside a-Shell",
+      "localizedDescription": "For the iPhone and a-Shell. No sideloading, no server: one Python file. Not made by or connected with Google or YouTube.",
+      "versions": [
+        {
+          "version": "0.6",
+          "date": "2026-12-30",
+          "downloadURL": "https://raw.githubusercontent.com/DaniellowJar/YT-From-A-shell/main/yt.py"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin (GameCube and Wii)",
+      "bundleIdentifier": "io.github.dougchansan.wasm-dolphin",
+      "developerName": "Douglas Whittingham, from the Dolphin project",
+      "subtitle": "GameCube and Wii emulator in a browser tab",
+      "localizedDescription": "Needs desktop Chrome; it has not been tried on a phone. GPL-2.0-or-later. Bring your own disc dumps, none are included.",
+      "versions": [
+        {
+          "version": "0.1.1-4e539c1",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/dougchansan/wasm-dolphin/archive/4e539c1a3d8edebbc28f5c067ea8f91e0fc1b468.zip"
+        }
+      ]
+    }
+  ]
+}
