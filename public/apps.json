@@ -1,0 +1,19 @@
+{
+  "name": "Dan's A-Shapps",
+  "apps": [
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "version": "wasm-dolphin 0.1.1 (4e539c1)",
+      "summary": "GameCube and Wii emulator in a browser tab",
+      "description": "Needs desktop Chrome. Bring your own disc dumps; none are included. Xbox and other standard controllers work after a button press.",
+      "url": "apps/dolphin/",
+      "license": "GPL-2.0-or-later",
+      "homepage": "https://github.com/dougchansan/wasm-dolphin",
+      "install": {
+        "repo": "https://github.com/dougchansan/wasm-dolphin",
+        "commit": "4e539c1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dan's A-Shapps launcher</title>
+  <link rel="icon" href="data:,">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dan's A-Shapps</h1>
+    <nav>
+      <button data-tab="browse">Browse</button>
+      <button data-tab="installed">Installed</button>
+      <button data-tab="sources">Sources</button>
+    </nav>
+  </header>
+  <main>
+    <input id="search" type="search" placeholder="Search apps" aria-label="Search apps">
+    <ul id="list"></ul>
+    <form id="add" hidden>
+      <input id="url" type="url" placeholder="https://example.com/apps.json" aria-label="Source URL" required>
+      <button>Add source</button>
+    </form>
+    <p id="status" role="status"></p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

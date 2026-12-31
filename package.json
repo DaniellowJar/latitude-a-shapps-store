@@ -1,0 +1,10 @@
+{
+  "name": "dans-a-shapps-launcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "start": "node server.mjs"
+  }
+}

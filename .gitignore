@@ -1,0 +1,8 @@
+apps/
+.DS_Store
+*.iso
+*.rvz
+*.wbfs
+*.gcm
+*.rar
+*.sav
