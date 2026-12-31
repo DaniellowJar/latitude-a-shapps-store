@@ -53,5 +53,5 @@ createServer((request, response) => {
   });
   createReadStream(file).pipe(response);
 }).listen(port, "127.0.0.1", () => {
-  console.log(`Dan's A-Shapps launcher: http://127.0.0.1:${port}/`);
+  console.log(`Latitude A-Shapps Store: http://127.0.0.1:${port}/`);
 });

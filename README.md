@@ -1,6 +1,6 @@
-# Dan's A-Shapps launcher
+# Latitude A-Shapps Store
 
-A small store-style launcher for "A-Shapps": apps that run in the browser, so
+A small store for "A-Shapps": apps that run in the browser, so
 nothing has to be signed or sideloaded.
 
 ```bash
